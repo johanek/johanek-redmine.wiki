@@ -18,7 +18,7 @@ Syntax checks are performed using [puppet-syntax](https://github.com/gds-operati
 
 #### Spec tests
 
-Internal logic of the module should have test coverage, using puppet-rspec tests. These can be run with `rake spec`
+Internal logic of the module should have test coverage, using [puppet-rspec](http://rspec-puppet.com/) tests. These can be run with `rake spec`
 
 ### Integration tests
 
